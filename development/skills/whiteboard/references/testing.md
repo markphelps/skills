@@ -1,5 +1,20 @@
 # Whiteboard skill tests
 
+## Conversational tour
+
+In a fresh session on a large checkout, record the initial Git status. Run
+`/whiteboard`, choose a suggested area, follow a handoff, then select a branch
+inside that flow. Ask to move sideways, then say “back”, “up” and “overview”.
+
+Check the tool trace: one shallow parallel scan if supported, then only focused
+reads. Verify the handoff and branch against source or a test. Each view should
+explain the current layer and recommend a specific next stop without following
+it. Back restores the prior view; up restores its parent. Fail on a quiz, a
+repeated broad scan, lost orientation, unsupported claims, or any writes
+(including ignored map files). Compare Git status afterward.
+
+## Saved maps
+
 Run the deterministic handoff and map-format tests from the agent-plugins
 repository root:
 

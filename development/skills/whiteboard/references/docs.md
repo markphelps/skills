@@ -44,8 +44,8 @@ If not shared and `.map/scout.md` has no recorded choice, ask once:
 > The map isn't tracked in this repo. Include `docs/map/` in this PR, or write
 > self-contained docs that don't link to it?
 
-Record the answer in `.map/scout.md`. "Include" adds the map to the docs commit
-and then treats it as shared.
+After the user selects changes, record the answer in `.map/scout.md`. "Include"
+adds the map to the docs commit and then treats it as shared.
 
 ## The proposal
 
@@ -126,7 +126,7 @@ on a clear yes, push the branch and open the PR with:
 ## After the PR
 
 Append `proposed: <branch>` to each included friction entry in the map (and note
-the branch in `.map/scout.md`). On the next `/whiteboard` or `refresh`:
+the branch in `.map/scout.md`). On the next `/whiteboard refresh`:
 
 - **Change reachable from HEAD** (`git merge-base --is-ancestor`, or the
   corrected text is present at HEAD after a squash merge): remove the entry, and
