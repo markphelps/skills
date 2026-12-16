@@ -32,6 +32,10 @@ agent context.
 - `decision-records`: write or update decision and implementation-plan records
   (ADRs) in a repo's records directory, keep the registry table in sync, and
   preserve history through amendments and supersession
+- `defend-pr`: help an author thoroughly understand and defend a GitHub PR,
+  GitLab MR, or stacked PR/MR chain (especially AI-authored changes) with
+  evidence-tagged rationale, incremental stack deltas, and adversarial reviewer
+  prep
 - `github-pr-fixup`: check out an existing GitHub PR branch, address active
   unresolved review comments and failing CI, then push fixes back to that PR
 - `whiteboard`: guide read-only codebase tours, trace flows, and recommend
@@ -66,6 +70,11 @@ agent context.
 - For whiteboard maps, never invent design rationale. Tag rationale claims with
   evidence. Tours are read-only. Save maps and scout notes only on request. `/whiteboard docs` writes only to a worktree branch, keeps
   source edits to a comments-only commit, and pushes only on confirmation.
+- For PR/MR defense (`defend-pr`), stay strictly read-only: never mutate the
+  working tree, switch branches, resolve threads, or post comments. Never invent
+  design intent for AI-authored code; tag claims as `[code]`, `[cited: ...]`,
+  `[inferred]`, or `[gap]`, and explain stacked PRs/MRs strictly as incremental
+  deltas in topological order.
 - For feature maps, record only drive steps observed to work, drive local or
   development environments only, never write secret values, and write only
   inside the generated skill directory.
