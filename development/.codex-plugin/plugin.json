@@ -1,7 +1,7 @@
 {
   "name": "development",
   "version": "0.0.13",
-  "description": "Developer workflow skills for agent context, PR fixups, CLI design, multi-agent plan councils, codebase-grounded landing copy, architecture mapping and whiteboard defense, OSS readiness, OSS marketing, session log audits, agent feature maps, bug verification, decision records, source-grounded technical manuals, source-checked course notes, and GitHub Actions self-hosted runners.",
+  "description": "Developer workflow skills for agent context, PR fixups, CLI design, multi-agent plan councils, codebase-grounded landing copy, guided codebase exploration, OSS readiness, OSS marketing, session log audits, agent feature maps, bug verification, decision records, source-grounded technical manuals, source-checked course notes, and GitHub Actions self-hosted runners.",
   "author": {
     "name": "Mark Phelps"
   },
@@ -69,7 +69,7 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "Development",
-    "shortDescription": "Agent context, PR fixup, CLI design, plan councils, landing copy, architecture mapping and whiteboard defense, OSS readiness, marketing, session log audit, feature maps, bug verification, decision records, technical manuals, course notes, and runner workflows",
+    "shortDescription": "Agent context, PR fixup, CLI design, plan councils, landing copy, guided codebase exploration, OSS readiness, marketing, session log audit, feature maps, bug verification, decision records, technical manuals, course notes, and runner workflows",
     "longDescription": "Development workflow skills for auditing agent context files, fixing existing GitHub PRs, designing humane command-line interfaces, deliberating plans with a council of the other installed agent CLIs, writing product landing-page copy backed by shipped code, mapping codebase architecture and design rationale, preparing GitHub repos for open source release, sharpening OSS README positioning, mining local agent session logs for papercuts in your own tools, building feature maps that let agents drive and verify an app, verifying whether claimed bugs are real, writing and maintaining decision and plan records (ADRs), writing source-grounded technical manuals as print-ready PDFs, turning photos of lecture notes into source-checked study notes pitched at the reader's level, and running GitHub Actions self-hosted runners on a Linux host.",
     "developerName": "Mark Phelps",
     "category": "Development",
@@ -81,7 +81,7 @@
       "Review this CLI against clig.dev and suggest concrete improvements.",
       "Design commands, flags, help text, and output behavior for a new command-line tool.",
       "Map this codebase into a layered architecture overview.",
-      "Quiz me whiteboard-defense style on this system's flows, trade-offs, and failure modes.",
+      "/whiteboard Give me a tour and recommend which flow to follow first.",
       "Turn this codebase map into doc and comment fixes on a branch.",
       "Build a feature map so agents can drive and verify this app.",
       "Write landing-page copy for this product using only capabilities proven by its codebase.",

@@ -1,15 +1,14 @@
 # File templates
 
-Four files: the overview, region files, scout notes, and defense records. Map
-files and supporting evidence may be local and gitignored. A receipt that points
-outside the map artifacts must refer to a persistent path committed in `HEAD`.
+Three templates: the overview, region files, and scout notes. Map files and
+supporting evidence may be local and gitignored. A receipt that points outside
+the map artifacts must refer to a persistent path committed in `HEAD`.
 
 ## Contents
 
 - `docs/map/index.md`
 - `docs/map/<region>.md`
 - `.map/scout.md`
-- `.map/defense/<region>.md`
 
 ## `docs/map/index.md`
 
@@ -65,9 +64,6 @@ down or slow, and where the system is known to be fragile. Receipts inline.>
 - `unexplained` <Cross-cutting decision with no recorded why> (`<receipt>`)
 - ...
 ```
-
-Keep pass status and defense results out of this file. They belong in the local
-defense records.
 
 ## `docs/map/<region>.md`
 
@@ -161,38 +157,3 @@ directory.
 
 - <things noticed but not followed yet>
 ```
-
-## `.map/defense/<region>.md`
-
-```markdown
----
-region: <slug>
-derived_from: <mapped_at sha of the region when core questions were derived>
-status: in-progress | passed
----
-
-# Defense: <Human name>
-
-## Core questions
-
-- [x] CQ1 (trade-off) <question> — passed <YYYY-MM-DD>
-- [ ] CQ2 (failure) <question>
-- [ ] CQ3 (adversarial) <question>
-- [ ] CQ4 (data) <question>
-
-## Gaps
-
-- <Concept the user missed and hasn't yet recovered, with the file that explains
-  it>
-
-## Log
-
-### <YYYY-MM-DD>
-
-- CQ2 missed: <what they said vs what the code does>; drilled into <topic>
-- CQ1 passed without hint
-- Stated: <rationale the user gave for an inferred decision>, saved to map
-```
-
-Remove a gap once the user answers the related question correctly in a later
-session. The log is append-only; keep entries to one line each.
