@@ -11,6 +11,7 @@ source-checked course notes, and GitHub Actions self-hosted runners.
 
 | Skill                       | What It Does                                                                                                                   | When to Invoke                                                                                                                              |
 | --------------------------- | ------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| `architecture-md`           | Generates or refreshes `ARCHITECTURE.md` from the architecture.md template, checked against the code.                          | When a repo needs an architecture overview file, or its existing one is stale or off-template.                                              |
 | `cli-design`                | Designs and reviews command-line interfaces using clig.dev guidance.                                                           | When creating CLI commands, flags, help text, output contracts, error messages, or destructive workflows.                                   |
 | `codebase-landing-copy`     | Writes product landing-page copy grounded in shipped code and an evidence ledger.                                              | When writing or fact-checking landing pages, homepages, product pitches, hero copy, or store listings for a repo-backed product.            |
 | `council`                   | Has the lead agent deliberate a plan with the other installed agent CLIs over read-only review turns.                          | When the user asks to convene the council, consult the other agents, or deliberate for N turns before planning.                             |
@@ -43,6 +44,8 @@ source-checked course notes, and GitHub Actions self-hosted runners.
   of opening a new PR.
 - OSS readiness and OSS marketing are separate concerns. Readiness covers
   contribution mechanics; marketing covers first-visit clarity and conversion.
+- Architecture-md writes one committed reference file; `whiteboard` is the
+  interactive tour, and `decision-records` covers why a single choice was made.
 - Whiteboard starts a read-only tour on explicit invocation. `map` saves an
   architecture map under `docs/map/` and scout notes under `.map/`. Its `docs`
   mode proposes doc and comment fixes on a separate branch; source files change

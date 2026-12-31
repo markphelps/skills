@@ -16,6 +16,8 @@ agent context.
 
 ## Current Skill Surface
 
+- `architecture-md`: generate or refresh a repo's `ARCHITECTURE.md` from the
+  11-section architecture.md template, with statements checked against the code
 - `cli-design`: design, build, or review command-line interfaces using the
   Command Line Interface Guidelines from clig.dev
 - `council`: before finalizing a plan, deliberate with the other agent CLIs
@@ -61,6 +63,9 @@ agent context.
 - For user-facing context rewrites, preserve the skill's
   inspect -> audit -> propose -> confirm -> apply loop unless the user has
   explicitly asked for direct repo-doc edits here.
+- For `ARCHITECTURE.md` files, write only that file, keep the 11 template
+  headings in order, mark unknowns as "Not evident from the repository", and
+  carry over every still-true fact when restructuring an existing document.
 - For PR fixups, work on the existing PR branch. Do not open a replacement PR,
   do not resolve review threads unless asked, and ignore resolved or outdated
   review comments.
